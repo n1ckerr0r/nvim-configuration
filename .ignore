@@ -1,0 +1,26 @@
+# Lua и LuaJIT
+*.luac
+*.jlc
+
+# LuaRocks
+*.rock
+rocks/
+dependencies/
+deps/
+
+# Временные файлы и редакторы
+*.tmp
+*.bak
+*.swp
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Результаты сборки (если применимо)
+build/
+dist/
+
+# Логи и конфиги
+*.log
+.env
